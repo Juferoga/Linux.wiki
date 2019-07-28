@@ -65,12 +65,12 @@ Para agregarlo en el arranque de la terminal agregar en .bashrc
 
 ```screenfetch```
 
-mas info. [https://geekland.eu/personalizar-terminal-con-screenfetch/]
+mas info. https://geekland.eu/personalizar-terminal-con-screenfetch/
 
 ### Mi estupida y sensual terminal
 
 No me gusto pero es otra forma de personalizacion 
-[https://hipertextual.com/archivo/2014/10/mi-estupida-y-sensual-terminal/]
+https://hipertextual.com/archivo/2014/10/mi-estupida-y-sensual-terminal/
 
 ### ZSH & Git-Core
 
