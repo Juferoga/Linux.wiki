@@ -58,5 +58,11 @@ Funciona para mover o renombrar un archivo.
 Se utiliza `chmod` para cambiar los permisos de un archivo, X W R or 777
 (777 not recomendable).
 
+## MANEJO DE PAQUETES
+ 
+apt | manejador de paquetes.
+apt-get install paquete | para instalar.
+apt remove paquete | para remover paquetes.
+
 ### poweroff or shutdown 
 ### reboot
