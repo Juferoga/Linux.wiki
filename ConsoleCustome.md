@@ -7,7 +7,7 @@ Personalizar la terminal de nuestro sistema operativo.
 Modificar el archivo en la raiz que tiene nombre .bashrc
 en la parte superior se agrega un echo que nos salude XD
 
-'
+```
 echo "
 
          --------------------- ------------------------------------
@@ -21,7 +21,7 @@ echo "
         | Y888P               |      2019  - recovery trash PC     |
          --------------------- ------------------------------------
 "
-'
+```
 
 Nota : Evitar tratar de cambiar el color se daña el
 diseño de la consola.
@@ -31,9 +31,9 @@ diseño de la consola.
 Poner la fecha y la hora de forma constante en la terminal
 se agrega el siguiente codigo
 
-'
+```
 while true; do echo -ne "\e[s\e[0;$((COLUMNS-27))H$(date)\e[u"; sleep 1; done& 
-'
+```
 
 ## Otras Formas de Personalizacion de la Terminal
 
@@ -44,11 +44,11 @@ ademas de una recopilacion de propiedades del sistema
 
 Para instalar:
 
-'sudo apt-get install screenfetch'
+```sudo apt-get install screenfetch```
 
 Para agregarlo en el arranque de la terminal agregar en .bashrc
 
-'screenfetch'
+```screenfetch```
 
 mas info. [https://geekland.eu/personalizar-terminal-con-screenfetch/]
 
@@ -64,37 +64,37 @@ de todo el shell
 
 Instalar ZSH:
 
-'sudo apt-get install zsh'
+```sudo apt-get install zsh```
 
 Instalar Git-core:
 
-'sudo apt-get install git-core'
+```sudo apt-get install git-core```
 
 Descargar el instalador de Oh My ZSH que es un aditamento de ZSH
 
-'wget https://github.com/robbyrussell/oh-my-zsh/raw/master/tools/install.sh -O - | zsh'
+```wget https://github.com/robbyrussell/oh-my-zsh/raw/master/tools/install.sh -O - | zsh```
 
 Cambiar todo el Shell a ZSH
 
-'chsh -s `which zsh`'
+```chsh -s `which zsh` ```
 
 ### Creador de mensajes de bienvenida Cowsay & Fortune-mod
 
 instalar cowsay
 
-'sudo apt-get install cowsay'
+```sudo apt-get install cowsay```
 
 instalar fortune
 
-'sudo apt-get install fortune-mod'
+```sudo apt-get install fortune-mod```
 
 agregar comando de cowsay en bashrc y listo
 
-'fortune | cowsay -pn'
+```fortune | cowsay -pn```
 
 muestra una vaca con una frase que se puede personalizar despues.
 
-'fortune | cowsay -f '
+```fortune | cowsay -f ```
 
 a este comando se le puede agregar
 
@@ -103,7 +103,7 @@ a este comando se le puede agregar
 
 Ejemplo:
 
-'fortune | cowsay -f tux "Texto que dice el dibujo"'
+```fortune | cowsay -f tux "Texto que dice el dibujo"```
 
 
 
