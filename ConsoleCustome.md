@@ -6,15 +6,15 @@ Personalizar la terminal de nuestro sistema operativo.
 
 Se crea un backup de la terminal que cambiamos
 
- 1. $ cp ~/.bashrc ~/.bashrc.bak 
+ ``` $ cp ~/.bashrc ~/.bashrc.bak ```
 
 Copiamos la version por default con
 
- 2. $ cp /etc/skel/.bashrc ~/
+ ``` $ cp /etc/skel/.bashrc ~/ ```
 
 Finalmente iniciamos el .bashrc para actualizar el archivo copiado
 
- 3. $ source ~/.bashrc
+ ``` $ source ~/.bashrc ```
 
 
 ## Mensaje de bienvenida
